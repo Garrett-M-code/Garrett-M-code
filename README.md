@@ -27,25 +27,42 @@ I am an active civil servant working on [NASA](https://nasa.gov/)'s Artemis prog
 ### Languages
 ![c](https://img.shields.io/badge/C-Programming?style=for-the-badge&logo=C&logoColor=%23ffffff&color=%23A8B9CC)
 ![c++](https://img.shields.io/badge/C%2B%2B-Programming?style=for-the-badge&logo=C%2B%2B&logoColor=%23ffffff&color=%2300599C)
-![java](https://img.shields.io/badge/Java-Programming?style=for-the-badge&color=%23f89820)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![typescript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![matlab](https://img.shields.io/badge/Matlab-Programming?style=for-the-badge&color=%2300558C)
 ![julia](https://img.shields.io/badge/Julia-Programming?style=for-the-badge&logo=Julia&logoColor=%23ffffff&color=%239558B2)
+![Arm](https://img.shields.io/badge/arm-%230091BD.svg?style=for-the-badge&logo=arm&logoColor=white)
+![RISC-V](https://img.shields.io/badge/riscv-%23283272.svg?style=for-the-badge&logo=riscv&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-blueviolet?style=for-the-badge&logo=amd)
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+
 
 ### Tools
 
 ![Linux](https://img.shields.io/badge/Linux-Programming?style=for-the-badge&logo=Linux&logoColor=%23000000&color=%23FCC624)
 ![Unix](https://img.shields.io/badge/Unix-Programming?style=for-the-badge&logo=FreeBSD&logoColor=%23ffffff&color=%23AB2B28)
-![Github](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/Platform%20IO-Programming?style=for-the-badge&logo=PlatformIO&logoColor=%23ffffff&color=%23F5822A)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-%23222.svg?style=for-the-badge&logo=platformio&logoColor=%23f5822a)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Altium](https://img.shields.io/badge/Altium-Programming?style=for-the-badge&logoColor=%23ffffff&color=%23F80046)
 ![KiCad](https://img.shields.io/badge/KiCad-Programming?style=for-the-badge&logo=KiCad&logoColor=%23ffffff&color=%23314CB0)
-![]()
-![]()
+![AutoDesk](https://img.shields.io/badge/autodesk-%23000000.svg?style=for-the-badge&logo=autodesk&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-%2302303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+
+### Systems
+
+![Kali](https://img.shields.io/badge/Kali-%23268BEE.svg?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-%23D70A53.svg?style=for-the-badge&logo=debian&logoColor=white)
+![Red Hat](https://img.shields.io/badge/Red%20Hat-%23EE0000.svg?style=for-the-badge&logo=redhat&logoColor=white)
+![Junipernetworks](https://img.shields.io/badge/junipernetworks-%2384B135.svg?style=for-the-badge&logo=junipernetworks&logoColor=white)
+![Mikrotik](https://img.shields.io/badge/mikrotik-%23293239.svg?style=for-the-badge&logo=mikrotik&logoColor=white)
 
 ## Links
 [![portfolio](https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://garrettmoore.work/)
