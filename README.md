@@ -14,7 +14,7 @@
 On campus I participate in a variety of clubs, student organizations, and research, including:
 - Co-founding [Advanced Research in Exploitation & Security (ARES) Lab](https://ares-uga.github.io/ARES-Website/), UGA's first undergraduate cybersecurity lab. Likewise, I serve as Head of Embedded Systems Security Research. In ARES we find vulnerabilities in embedded devices and popularly used services. From there, we report the vulnerabilities to create a safer world for everyone!
 - [Small Satellite Research Lab (SSRL)](https://smallsat.uga.edu/) Chief Systems Engineer for our ground station. I manage over 12 members and build support for satellite-to-ground telecommunication. In addition, I work as an RF Engineer, where I design the software and hardware behind our custom radio interface. Similarly, I work on the LEARNSat project as an embedded software engineer developing affordable cubesats for schools' educational research projects.
-- [The Hack Pack](https://thehackpack.org/) Lead Training Coordinator for the club. In The Hack Pack we train students in the fundamentals of cybersecurity, and use that knowledge to compete. Thus far, I've gotten top finished is NCAE Cybergames Southeast 2025, NCAE Cyber Games Southeast 2026, FaustCTF, and more! 
+- [The Hack Pack](https://thehackpack.org/) Lead Training Coordinator for the club. In The Hack Pack we train students in the fundamentals of cybersecurity, and use that knowledge to compete. Thus far, I've gotten top finished is NCAE Cybergames Southeast 2025, NCAE Cyber Games Southeast 2026, FaustCTF, NYU's CSAW ESC 2026, MITRE eCTF and more! 
 - [Dev Dogs](https://devdogsuga.org/), where I served as the Algorithms Team Lead for the Spring 2025 semester.
 - SHPE, Physics Club, and many more!
 
