@@ -1,4 +1,19 @@
-## Hi there 👋
+<div align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1100&color=36F731&center=true&width=570&lines=+%F0%9F%91%8B++Hi%2C+I'm+Garrett+M.;Engineer%2C+Hacker%2C+Extraordinaire;EE+%26+CompE+%40+UGA;NASA+Launch+Control+Engineer" alt="Typing SVG" /></a>
+  <hr />
+  <p align="center">
+    <a href="https://garrettmoore.work/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white" alt="portfolio" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/Garrett-M-code/Personal-Website/blob/main/assets/GARRETT_MOORE_RESUME.pdf" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-docs&logoColor=white" alt="resume" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/garrett-moore-/" target="_blank" rel="noopener noreferrer"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff&style=for-the-badge" alt="linked-in" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="mailto:garrettmoorework@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="gmail" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/Garrett-M-code" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white" alt="github" /></a>
+  </p>
+  <br />
+</div>
 
 ## 📡 About Me
 🎓 I am Garrett Moore, an undergraduate at the University of Georgia majoring in both Computer Systems Engineering and Electrical & Electronics Engineering. In addition, I am pursuing a minor in computer science and certificate program in cybersecurity & privacy.  
@@ -69,12 +84,22 @@ I am an active civil servant working on [NASA](https://nasa.gov/)'s Artemis prog
 ![Junipernetworks](https://img.shields.io/badge/junipernetworks-%2384B135.svg?style=for-the-badge&logo=junipernetworks&logoColor=white)
 ![Mikrotik](https://img.shields.io/badge/mikrotik-%23293239.svg?style=for-the-badge&logo=mikrotik&logoColor=white)
 
-## Links
-[![portfolio](https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://garrettmoore.work/)
-[![resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-docs&logoColor=white)](https://github.com/Garrett-M-code/Personal-Website/blob/main/assets/GARRETT_MOORE_RESUME.pdf)
-[![linked-in](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff&style=for-the-badge)](https://www.linkedin.com/in/garrett-moore-/)
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:garrettmoorework@gmail.com)
-[![github](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Garrett-M-code)
+[![Garrett's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Garrett-M-code&theme=github-compact)](https://github.com/Garrett/M-code)
+
+<div align="center">
+  <br />
+  <p align="center">
+    <a href="https://garrettmoore.work/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white" alt="portfolio" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/Garrett-M-code/Personal-Website/blob/main/assets/GARRETT_MOORE_RESUME.pdf" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-docs&logoColor=white" alt="resume" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/garrett-moore-/" target="_blank" rel="noopener noreferrer"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff&style=for-the-badge" alt="linked-in" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="mailto:garrettmoorework@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="gmail" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/Garrett-M-code" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white" alt="github" /></a>
+  </p>
+</div>
 
 <!--
 **Garrett-M-code/Garrett-M-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
