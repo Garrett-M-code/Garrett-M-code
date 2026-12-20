@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=45&pause=1100&color=36F731&center=true&width=870&height=80&lines=+%F0%9F%91%8B++Hi%2C+I'm+Garrett+M.;Engineer%2C+Hacker%2C+Extraordinaire;EE+%26+CompE+%40+UGA;NASA+Launch+Control+Engineer" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=45&pause=1100&color=F76131&center=true&width=870&height=80&lines=+%F0%9F%91%8B++Hi%2C+I'm+Garrett+M.;Engineer%2C+Hacker%2C+Extraordinaire;EE+%26+CompE+%40+UGA;NASA+Launch+Control+Engineer" alt="Typing SVG" /></a>
   <p align="center">
     <img src="./lavender-orbit.svg" alt="divider" height="75%" />
   </p>
@@ -87,7 +87,7 @@ I am an active civil servant working on [NASA](https://nasa.gov/)'s Artemis prog
 ![Junipernetworks](https://img.shields.io/badge/junipernetworks-%2384B135.svg?style=for-the-badge&logo=junipernetworks&logoColor=white)
 ![Mikrotik](https://img.shields.io/badge/mikrotik-%23293239.svg?style=for-the-badge&logo=mikrotik&logoColor=white)
 
-[![Garrett's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Garrett-M-code&theme=github-compact)](https://github.com/Garrett/M-code)
+[![Garrett's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Garrett-M-code&theme=github-compact)](https://github.com/Garrett-M-code)
 
 <div align="center">
   <br />
