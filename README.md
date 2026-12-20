@@ -1,6 +1,8 @@
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1100&color=36F731&center=true&width=570&lines=+%F0%9F%91%8B++Hi%2C+I'm+Garrett+M.;Engineer%2C+Hacker%2C+Extraordinaire;EE+%26+CompE+%40+UGA;NASA+Launch+Control+Engineer" alt="Typing SVG" /></a>
-  <hr />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=45&pause=1100&color=36F731&center=true&width=870&height=80&lines=+%F0%9F%91%8B++Hi%2C+I'm+Garrett+M.;Engineer%2C+Hacker%2C+Extraordinaire;EE+%26+CompE+%40+UGA;NASA+Launch+Control+Engineer" alt="Typing SVG" /></a>
+  <p align="center">
+    <img src="./lavender-orbit.svg" alt="divider" height="75%" />
+  </p>
   <p align="center">
     <a href="https://garrettmoore.work/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white" alt="portfolio" /></a>
     &nbsp;&nbsp;&nbsp;
@@ -14,6 +16,7 @@
   </p>
   <br />
 </div>
+
 
 ## 📡 About Me
 🎓 I am Garrett Moore, an undergraduate at the University of Georgia majoring in both Computer Systems Engineering and Electrical & Electronics Engineering. In addition, I am pursuing a minor in computer science and certificate program in cybersecurity & privacy.  
