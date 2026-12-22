@@ -87,7 +87,7 @@ I am an active civil servant working on [NASA](https://nasa.gov/)'s Artemis prog
 ![Junipernetworks](https://img.shields.io/badge/junipernetworks-%2384B135.svg?style=for-the-badge&logo=junipernetworks&logoColor=white)
 ![Mikrotik](https://img.shields.io/badge/mikrotik-%23293239.svg?style=for-the-badge&logo=mikrotik&logoColor=white)
 
-[![Garrett's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Garrett-M-code&theme=github-compact&line=F76131FF&area_color=fc7e93&hide_title=true&point=fcc7d0)](https://github.com/Garrett/M-code)
+[![Garrett's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Garrett-M-code&theme=github-compact&line=F76131FF&area_color=fc7e93&hide_title=true&point=fcc7d0)](https://github.com/Garrett-M-code)
 <div align="center">
   <br />
   <p align="center">
